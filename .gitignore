@@ -170,3 +170,4 @@ compile_flags.txt
 
 # Local .envrc overrides
 .envrc.local
+.ccls-cache

@@ -30,6 +30,8 @@ require_relative "herb/configuration"
 require_relative "herb/version"
 
 require_relative "herb/visitor"
+require_relative "herb/builder"
+require_relative "herb/printer"
 require_relative "herb/engine"
 
 begin
